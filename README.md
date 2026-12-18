@@ -52,6 +52,20 @@ Installation and Setup
    "cd backend"
    "npm install"
    "node server.js"
+## Project Screenshots
+
+### Home Page
+![Home Page](ShopEase%20Screenshots/Home.png)
+
+### Products Page
+![Products](ShopEase%20Screenshots/Products.png)
+
+### Cart Page
+![Cart](ShopEase%20Screenshots/Cart.png)
+
+### Login Page
+![Login](ShopEase%20Screenshots/Login.png)
+   
 
 Project Status
 
